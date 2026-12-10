@@ -32,6 +32,8 @@ jobs:
       - uses: gap-actions/build-pkg-docs@v2
         with:
           use-latex: true
+      - name: Install libdeflate-gzip for .release
+        run: sudo apt-get update && sudo apt-get install -y libdeflate-tools
       - name: Run .release script
         run: |
           ./.release

@@ -1,11 +1,13 @@
 #!/bin/sh
 # This file is executed by the `release.yml` workflow
+set -e
 echo "Current package disk space usage:"
 du -cks id* small*
 echo "Compressing data files..."
+# libdeflate's best level writes standard gzip, smaller than gzip's
 for file in id*/*.* small*/*.*
 do
-    gzip -n -f "$file"
+    libdeflate-gzip -12 -f "$file"
     printf .
 done
 echo
