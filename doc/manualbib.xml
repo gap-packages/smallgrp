@@ -99,6 +99,7 @@
   <mrnumber>671329 (84a:20013)</mrnumber>
   <mrclass>20C15</mrclass>
   <mrreviewer>Bhama Srinivasan</mrreviewer>
+  <doi>10.1515/crll.1982.336.201</doi>
   <other type="coden">JRMAA8</other>
   <other type="fjournal">Journal für die Reine und Angewandte
       Mathematik</other>
@@ -119,6 +120,7 @@
   <mrnumber>883878 (88d:20014)</mrnumber>
   <mrclass>20C15 (20C30 20H15)</mrclass>
   <mrreviewer>Bhama Srinivasan</mrreviewer>
+  <doi>10.1016/0021-8693(87)90082-2</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -149,6 +151,7 @@
                       decoding; algorithm description</keywords>
   <mrnumber>679157 (84a:20041)</mrnumber>
   <mrclass>20F05 (20-04)</mrclass>
+  <doi>10.1017/cbo9780511661884.008</doi>
 </incollection></entry>
 
 <entry id="AR84"><incollection>
@@ -222,6 +225,7 @@
   <mrnumber>1226811 (94i:20029)</mrnumber>
   <mrclass>20C40 (20C15 68Q40)</mrclass>
   <mrreviewer>Wolfgang Lempken</mrreviewer>
+  <doi>10.2307/2153580</doi>
   <other type="coden">MCMPAF</other>
   <other type="fjournal">Mathematics of Computation</other>
 </article></entry>
@@ -241,6 +245,7 @@
   <pages>200&ndash;209</pages>
   <publisher>ACM Press</publisher>
   <crossref>ISSAC91</crossref>
+  <doi>10.1145/120694.120724</doi>
 </inproceedings></entry>
 
 <entry id="BC76"><article>
@@ -261,6 +266,7 @@
   <mrnumber>0399265 (53 #3116)</mrnumber>
   <mrclass>20F05</mrclass>
   <mrreviewer>D. L. Johnson</mrreviewer>
+  <doi>10.1017/S0013091500015790</doi>
   <other type="fjournal">Proceedings of the Edinburgh Mathematical Society.
       Series II</other>
 </article></entry>
@@ -280,6 +286,7 @@
   <mrnumber>0401901 (53 #5727)</mrnumber>
   <mrclass>20C30</mrclass>
   <mrreviewer>Larry C. Grove</mrreviewer>
+  <doi>10.1016/0021-8693(76)90223-4</doi>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
 
@@ -298,6 +305,7 @@
   <mrnumber>0304473 (46 #3608)</mrnumber>
   <mrclass>20C30</mrclass>
   <mrreviewer>A. Dress</mrreviewer>
+  <doi>10.2307/1995885</doi>
   <other type="fjournal">Transactions of the American Mathematical
       Society</other>
 </article></entry>
@@ -316,6 +324,7 @@
   <mrnumber>0396729 (53 #590)</mrnumber>
   <mrclass>20C15</mrclass>
   <mrreviewer>I. M. Isaacs</mrreviewer>
+  <doi>10.1016/0021-8693(76)90070-3</doi>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
 
@@ -349,6 +358,7 @@
   <mrnumber>1681346 (2000c:20001)</mrnumber>
   <mrclass>20-04 (20D05 20D10)</mrclass>
   <mrreviewer>Eamonn A. O'Brien</mrreviewer>
+  <doi>10.1006/jsco.1998.0258</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -367,6 +377,7 @@
   <mrnumber>1681347 (2000c:20002)</mrnumber>
   <mrclass>20-04 (20D05 20D10)</mrclass>
   <mrreviewer>Eamonn A. O'Brien</mrreviewer>
+  <doi>10.1006/jsco.1998.0259</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -384,6 +395,7 @@
   <issn>0092-7872</issn>
   <mrnumber>1853124 (2002f:20028)</mrnumber>
   <mrclass>20D60</mrclass>
+  <doi>10.1081/AGB-100002131</doi>
   <other type="coden">COALDM</other>
   <other type="fjournal">Communications in Algebra</other>
 </article></entry>
@@ -402,6 +414,7 @@
   <issn>1079-6762</issn>
   <mrnumber>1826989</mrnumber>
   <mrclass>20D60</mrclass>
+  <doi>10.1090/S1079-6762-01-00087-7</doi>
   <other type="fjournal">Electronic Research Announcements of the American
       Mathematical
               Society</other>
@@ -423,6 +436,7 @@
   <mrnumber>1935567 (2003h:20042)</mrnumber>
   <mrclass>20D99</mrclass>
   <mrreviewer>Robert M. Guralnick</mrreviewer>
+  <doi>10.1142/S0218196702001115</doi>
   <other type="fjournal">International Journal of Algebra and
       Computation</other>
 </article></entry>
@@ -443,6 +457,7 @@
   <mrnumber>554857 (81i:20034)</mrnumber>
   <mrclass>20E22</mrclass>
   <mrreviewer>Richard E. Phillips</mrreviewer>
+  <doi>10.1016/0021-8693(79)90311-9</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -463,6 +478,7 @@
   <mrnumber>1717413 (2000h:20033)</mrnumber>
   <mrclass>20D15 (20J05)</mrclass>
   <mrreviewer>Phạm Anh Minh</mrreviewer>
+  <doi>10.1017/S1446788700001166</doi>
   <other type="coden">JAMADS</other>
   <other type="fjournal">Australian Mathematical Society. Journal. Series A.
       Pure Mathematics and Statistics</other>
@@ -489,6 +505,7 @@
   Algorithmische Algebra und Zahlentheorie in Heidelberg</note>
   <mrnumber>1672078 (99m:20034)</mrnumber>
   <mrclass>20D15</mrclass>
+  <doi>10.1007/978-3-642-59932-3_18</doi>
 </incollection></entry>
 
 <entry id="NOV04"><article>
@@ -508,6 +525,7 @@
   <mrnumber>2068084 (2005c:20034)</mrnumber>
   <mrclass>20D15 (17B30)</mrclass>
   <mrreviewer>Jeffrey M. Riedl</mrreviewer>
+  <doi>10.1016/j.jalgebra.2003.11.012</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -526,6 +544,7 @@
   <issn>0021-8693</issn>
   <mrnumber>2166803 (2006d:20038)</mrnumber>
   <mrclass>20D15 (17B30)</mrclass>
+  <doi>10.1016/j.jalgebra.2005.01.019</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -557,6 +576,7 @@
   <mrnumber>2166799 (2006g:20001)</mrnumber>
   <mrclass>20-04 (20D06 20D10)</mrclass>
   <mrreviewer>Eamonn A. O'Brien</mrreviewer>
+  <doi>10.1016/j.jalgebra.2004.12.001</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -622,6 +642,7 @@
   <mrnumber>968150 (89m:11008)</mrnumber>
   <mrclass>11A25 (11Y05 11Y70)</mrclass>
   <mrreviewer>Samuel S. Wagstaff, Jr.</mrreviewer>
+  <doi>10.1090/S0025-5718-1989-0968150-2</doi>
   <other type="coden">MCMPAF</other>
   <other type="fjournal">Mathematics of Computation</other>
 </article></entry>
@@ -655,6 +676,7 @@
   <mrnumber>1390375 (97c:20020)</mrnumber>
   <mrclass>20C34 (20D08)</mrclass>
   <mrreviewer>Peter Fleischmann</mrreviewer>
+  <doi>10.1080/00927879608825701</doi>
   <other type="coden">COALDM</other>
   <other type="fjournal">Communications in Algebra</other>
 </article></entry>
@@ -673,6 +695,7 @@
   <mrnumber>1464789 (99a:11120)</mrnumber>
   <mrclass>11R18</mrclass>
   <mrreviewer>Wieb Bosma</mrreviewer>
+  <doi>10.1007/s002000050065</doi>
   <other type="coden">AAECEW</other>
   <other type="fjournal">Applicable Algebra in Engineering, Communication and
               Computing</other>
@@ -693,6 +716,7 @@
   <mrnumber>1633876 (99e:20005)</mrnumber>
   <mrclass>20B99 (20B40 20C15 20C40)</mrclass>
   <mrreviewer>Cheryl E. Praeger</mrreviewer>
+  <doi>10.1006/jsco.1998.0217</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -713,6 +737,7 @@
   <crossref>ISSAC98</crossref>
   <isbn>1-58113-002-3</isbn>
   <location>Rostock, Germany</location>
+  <doi>10.1145/281508.281540</doi>
   <other type="source">ACM Order No.: 505980, ACM member price $25</other>
 </inproceedings></entry>
 
@@ -730,6 +755,7 @@
   <mrnumber>1687309 (2000c:20015)</mrnumber>
   <mrclass>20C15</mrclass>
   <mrreviewer>Jürgen Ritter</mrreviewer>
+  <doi>10.1080/00927879908826589</doi>
   <other type="coden">COALDM</other>
   <other type="fjournal">Communications in Algebra</other>
 </article></entry>
@@ -770,6 +796,7 @@
   <mrnumber>0293615 (45 #2692)</mrnumber>
   <mrclass>55A05</mrclass>
   <mrreviewer>L. Neuwirth</mrreviewer>
+  <doi>10.1007/BF01389827</doi>
   <other type="fjournal">Inventiones Mathematicae</other>
 </article></entry>
 
@@ -787,6 +814,7 @@
   <mrnumber>0323910 (48 #2263)</mrnumber>
   <mrclass>20F05</mrclass>
   <mrreviewer>D. E. Cohen</mrreviewer>
+  <doi>10.1007/BF01406235</doi>
   <other type="fjournal">Inventiones Mathematicae</other>
 </article></entry>
 
@@ -924,6 +952,7 @@
   <mrnumber>635200 (82k:20061)</mrnumber>
   <mrclass>20F16 (03D40 20F10)</mrclass>
   <mrreviewer>V. A. Romanʹkov</mrreviewer>
+  <doi>10.1007/BF01214868</doi>
   <other type="coden">MAZEAX</other>
   <other type="fjournal">Mathematische Zeitschrift</other>
 </article></entry>
@@ -944,6 +973,7 @@
   <mrnumber>613868 (82e:20042)</mrnumber>
   <mrclass>20F10 (03D40 03D45 16A53)</mrclass>
   <mrreviewer>D. E. Cohen</mrreviewer>
+  <doi>10.1016/0021-8693(81)90138-1</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -998,6 +1028,7 @@
   <issn>0747-7171</issn>
   <mrnumber>1422147 (97g:20004)</mrnumber>
   <mrclass>20B15</mrclass>
+  <doi>10.1006/jsco.1996.0049</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -1016,6 +1047,7 @@
   <mrnumber>695893 (84f:20005)</mrnumber>
   <mrclass>20B05</mrclass>
   <mrreviewer>Michael Klemm</mrreviewer>
+  <doi>10.1080/00927878308822884</doi>
   <other type="coden">COALDM</other>
   <other type="fjournal">Communications in Algebra</other>
 </article></entry>
@@ -1034,6 +1066,7 @@
   <mrnumber>1271082 (95e:20006)</mrnumber>
   <mrclass>20B35 (20B40 68Q40)</mrclass>
   <mrreviewer>Gerhard Hiss</mrreviewer>
+  <doi>10.1006/jsco.1993.1056</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -1063,6 +1096,7 @@
   <issn>0747-7171</issn>
   <mrnumber>1227929 (94m:68091)</mrnumber>
   <mrclass>68Q40</mrclass>
+  <doi>10.1006/jsco.1993.1028</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -1099,6 +1133,7 @@
   <mrnumber>669659 (83k:20004b)</mrnumber>
   <mrclass>20-04 (20E25 20G40)</mrclass>
   <mrreviewer>J. D. Dixon</mrreviewer>
+  <doi>10.2307/2007344</doi>
   <other type="coden">MCMPAF</other>
   <other type="fjournal">Mathematics of Computation</other>
 </article></entry>
@@ -1119,6 +1154,7 @@
   <mrnumber>1015649 (90i:20003)</mrnumber>
   <mrclass>20-04 (20D20)</mrclass>
   <mrreviewer>J. D. Dixon</mrreviewer>
+  <doi>10.1016/S0747-7171(89)80068-9</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -1136,6 +1172,7 @@
   <keywords>permutation groups; homomorphisms</keywords>
   <mrnumber>818875 (87b:68057)</mrnumber>
   <mrclass>68Q40 (20-04 20B99)</mrclass>
+  <doi>10.1016/S0747-7171(85)80011-0</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -1165,6 +1202,7 @@
   <mrnumber>0318322 (47 #6869)</mrnumber>
   <mrclass>20F05</mrclass>
   <mrreviewer>H. S. M. Coxeter</mrreviewer>
+  <doi>10.1016/0012-365X(73)90104-0</doi>
   <other type="fjournal">Discrete Mathematics</other>
 </article></entry>
 
@@ -1235,6 +1273,7 @@
   <mrnumber>865891 (88a:20014)</mrnumber>
   <mrclass>20C15 (16A65 20G05)</mrclass>
   <mrreviewer>David Benson</mrreviewer>
+  <doi>10.1016/0021-8693(86)90238-3</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -1300,6 +1339,7 @@
   <mrnumber>1085773 (91m:20026)</mrnumber>
   <mrclass>20D10 (20-04)</mrclass>
   <mrreviewer>Michael C. Slattery</mrreviewer>
+  <doi>10.1007/BF00053292</doi>
   <other type="coden">AAMADV</other>
   <other type="fjournal">Acta Applicandae Mathematicae. An International
       Survey Journal
@@ -1320,6 +1360,7 @@
   <mrnumber>1157320 (93c:20067)</mrnumber>
   <mrclass>20F36 (20F10)</mrclass>
   <mrreviewer>D. F. Holt</mrreviewer>
+  <doi>10.1007/BF01444642</doi>
   <other type="coden">MAANA</other>
   <other type="fjournal">Mathematische Annalen</other>
 </article></entry>
@@ -1337,6 +1378,7 @@
   <issn>0938-1279</issn>
   <mrnumber>1464791</mrnumber>
   <mrclass>20C15</mrclass>
+  <doi>10.1007/s002000050067</doi>
   <other type="coden">AAECEW</other>
   <other type="fjournal">Applicable Algebra in Engineering, Communication and
               Computing</other>
@@ -1356,6 +1398,7 @@
   <mrnumber>1228206 (94i:11105)</mrnumber>
   <mrclass>11Y40 (11Rxx 68Q40)</mrclass>
   <mrreviewer>Joe P. Buhler</mrreviewer>
+  <doi>10.1007/978-3-662-02945-9</doi>
   <other type="pages">xii+534</other>
 </book></entry>
 
@@ -1374,6 +1417,7 @@
   <mrnumber>1075421 (91j:20033)</mrnumber>
   <mrclass>20C40 (20C15 20D15)</mrclass>
   <mrreviewer>Michael C. Slattery</mrreviewer>
+  <doi>10.1016/S0747-7171(08)80072-7</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -1393,6 +1437,7 @@
   <mrnumber>1075422 (91j:20034)</mrnumber>
   <mrclass>20C40 (20C15 20C20)</mrclass>
   <mrreviewer>Michael C. Slattery</mrreviewer>
+  <doi>10.1016/S0747-7171(08)80073-9</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -1432,6 +1477,7 @@
   <mrnumber>1635715 (99g:20011)</mrnumber>
   <mrclass>20B05 (20B40)</mrclass>
   <mrreviewer>D. F. Holt</mrreviewer>
+  <doi>10.1112/S1461157000000115</doi>
   <other type="fjournal">LMS Journal of Computation and Mathematics</other>
 </article></entry>
 
@@ -1449,6 +1495,7 @@
   <issn>0747-7171</issn>
   <mrnumber>1300351 (96a:68048)</mrnumber>
   <mrclass>68Q40 (20B07)</mrclass>
+  <doi>10.1006/jsco.1994.1032</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -1490,6 +1537,7 @@
   <mrnumber>2845584</mrnumber>
   <mrclass>20B15</mrclass>
   <mrreviewer>Thomas Michael Keller</mrreviewer>
+  <doi>10.1080/00927872.2010.515521</doi>
   <other type="coden">COALDM</other>
   <other type="fjournal">Communications in Algebra</other>
 </article></entry>
@@ -1565,6 +1613,7 @@
   <mrnumber>0422673 (54 #10659)</mrnumber>
   <mrclass>32C40 (55A25)</mrclass>
   <mrreviewer>Alan H. Durfee</mrreviewer>
+  <doi>10.1007/BF01406236</doi>
   <other type="fjournal">Inventiones Mathematicae</other>
 </article></entry>
 
@@ -1583,6 +1632,7 @@
   <mrnumber>1023969 (91c:20063)</mrnumber>
   <mrclass>20H15 (20F55)</mrclass>
   <mrreviewer>François Digne</mrreviewer>
+  <doi>10.1007/BF01199813</doi>
   <other type="coden">ACVMAL</other>
   <other type="fjournal">Archiv der Mathematik</other>
 </article></entry>
@@ -1600,6 +1650,7 @@
   <mrnumber>0224726 (37 #325)</mrnumber>
   <mrclass>20.80 (65.00)</mrclass>
   <mrreviewer>D. H. Lehmer</mrreviewer>
+  <doi>10.1007/BF02162877</doi>
   <other type="fjournal">Numerische Mathematik</other>
 </article></entry>
 
@@ -1619,6 +1670,7 @@
   <mrnumber>923674 (89b:20014)</mrnumber>
   <mrclass>20B10 (20B15 20B20)</mrclass>
   <mrreviewer>Wolfgang Knapp</mrreviewer>
+  <doi>10.1017/S0305004100064793</doi>
   <other type="coden">MPCPCO</other>
   <other type="fjournal">Mathematical Proceedings of the Cambridge
       Philosophical
@@ -1646,6 +1698,7 @@
   <mrnumber>1235797 (94h:20011)</mrnumber>
   <mrclass>20C15 (20C30)</mrclass>
   <mrreviewer>Peter Fleischmann</mrreviewer>
+  <doi>10.1090/dimacs/011/07</doi>
 </incollection></entry>
 
 <entry id="Dre69"><article>
@@ -1661,6 +1714,7 @@
   <mrnumber>0248239 (40 #1491)</mrnumber>
   <mrclass>20.80</mrclass>
   <mrreviewer>R. Schmidt</mrreviewer>
+  <doi>10.1007/BF01110213</doi>
   <other type="fjournal">Mathematische Zeitschrift</other>
 </article></entry>
 
@@ -1688,6 +1742,7 @@
   <mrnumber>1076077 (91j:20100)</mrnumber>
   <mrclass>20F55 (17B20 20H15)</mrclass>
   <mrreviewer>Robert Bédard</mrreviewer>
+  <doi>10.1016/0021-8693(90)90149-I</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -1711,6 +1766,7 @@
   <mrnumber>1146506 (92m:68052)</mrnumber>
   <mrclass>68Q40 (03D40 20F10)</mrclass>
   <mrreviewer>Klaus Madlener</mrreviewer>
+  <doi>10.1016/S0747-7171(08)80093-4</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -1735,6 +1791,7 @@
   <isbn>0-8218-0516-9</isbn>
   <mrnumber>1444133 (99a:20014)</mrnumber>
   <mrclass>20D10 (20-04)</mrclass>
+  <doi>10.1090/dimacs/028/08</doi>
 </incollection></entry>
 
 <entry id="EGN97"><article>
@@ -1754,6 +1811,7 @@
   <mrnumber>1461658 (98g:20080)</mrnumber>
   <mrclass>20H15 (82D25)</mrclass>
   <mrreviewer>Vojtěch Kopský</mrreviewer>
+  <doi>10.1107/S0108767397003462</doi>
   <other type="coden">ACACEQ</other>
   <other type="fjournal">Acta Crystallographica. Section A: Foundations of
               Crystallography</other>
@@ -1774,6 +1832,7 @@
   <mrnumber>1971491 (2004a:20005)</mrnumber>
   <mrclass>20B15</mrclass>
   <mrreviewer>Xianhua Li</mrreviewer>
+  <doi>10.1112/S146115700000036X</doi>
   <other type="fjournal">LMS Journal of Computation and Mathematics</other>
 </article></entry>
 
@@ -1801,6 +1860,7 @@
   <mrnumber>1697585 (2000e:20053)</mrnumber>
   <mrclass>20E22 (20F28 20J05)</mrclass>
   <mrreviewer>J. Wiegold</mrreviewer>
+  <doi>10.1017/S0013091500019842</doi>
   <other type="coden">PRMSA3</other>
   <other type="fjournal">Proceedings of the Edinburgh Mathematical Society.
       Series II</other>
@@ -1844,6 +1904,7 @@
   <mrnumber>1342790 (96d:20028)</mrnumber>
   <mrclass>20F05 (20F55)</mrclass>
   <mrreviewer>Daan Krammer</mrreviewer>
+  <doi>10.1017/cbo9780511629280.017</doi>
 </incollection></entry>
 
 <entry id="FS84"><incollection>
@@ -1893,6 +1954,7 @@
   <mrnumber>575705 (82d:20003)</mrnumber>
   <mrclass>20-04</mrclass>
   <mrreviewer>Colin M. Campbell</mrreviewer>
+  <doi>10.1007/3-540-09519-5_95</doi>
 </incollection></entry>
 
 <entry id="Fon62"><article>
@@ -1908,6 +1970,7 @@
   <mrnumber>0139667 (25 #3098)</mrnumber>
   <mrclass>20.80</mrclass>
   <mrreviewer>D. E. Littlewood</mrreviewer>
+  <doi>10.2307/1993841</doi>
   <other type="fjournal">Transactions of the American Mathematical
       Society</other>
 </article></entry>
@@ -1960,6 +2023,7 @@
   <mrnumber>0248801 (40 #2051)</mrnumber>
   <mrclass>55.20</mrclass>
   <mrreviewer>L. Neuwirth</mrreviewer>
+  <doi>10.1093/qmath/20.1.235</doi>
   <other type="fjournal">The Quarterly Journal of Mathematics. Oxford. Second
       Series</other>
 </article></entry>
@@ -1979,6 +2043,7 @@
   <mrnumber>1243835 (94i:20073)</mrnumber>
   <mrclass>20F55 (20C15)</mrclass>
   <mrreviewer>François Digne</mrreviewer>
+  <doi>10.1112/plms/s3-68.1.51</doi>
   <other type="coden">PLMTAL</other>
   <other type="fjournal">Proceedings of the London Mathematical Society. Third
       Series</other>
@@ -2012,6 +2077,7 @@
   <mrnumber>1480786 (98k:20066)</mrnumber>
   <mrclass>20F55 (06A07)</mrclass>
   <mrreviewer>Andrew Mathas</mrreviewer>
+  <doi>10.1006/jabr.1997.7096</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -2032,6 +2098,7 @@
   <mrnumber>1425324 (97i:20050)</mrnumber>
   <mrclass>20F55 (20C20)</mrclass>
   <mrreviewer>Stephen P. Humphries</mrreviewer>
+  <doi>10.1112/S0024611597000105</doi>
   <other type="coden">PLMTAL</other>
   <other type="fjournal">Proceedings of the London Mathematical Society. Third
       Series</other>
@@ -2052,6 +2119,7 @@
   <mrnumber>1250466 (94m:20018)</mrnumber>
   <mrclass>20C15</mrclass>
   <mrreviewer>Hiroshi Naruse</mrreviewer>
+  <doi>10.1006/aima.1993.1056</doi>
   <other type="coden">ADMTA4</other>
   <other type="fjournal">Advances in Mathematics</other>
 </article></entry>
@@ -2075,6 +2143,7 @@
   <issn>0938-1279</issn>
   <mrnumber>1486215 (99m:20017)</mrnumber>
   <mrclass>20C40 (20C33)</mrclass>
+  <doi>10.1007/BF01190329</doi>
   <other type="coden">AAECEW</other>
   <other type="fjournal">Applicable Algebra in Engineering, Communication and
               Computing</other>
@@ -2108,6 +2177,7 @@
   <mrnumber>1075428 (91j:20044)</mrnumber>
   <mrclass>20D10</mrclass>
   <mrreviewer>Patrizia Longobardi</mrreviewer>
+  <doi>10.1016/S0747-7171(08)80079-X</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -2147,6 +2217,7 @@
   <mrnumber>1322951 (96m:20011)</mrnumber>
   <mrclass>20C15</mrclass>
   <mrreviewer>François Digne</mrreviewer>
+  <doi>10.1090/S0002-9947-96-01491-2</doi>
   <other type="coden">TAMTAM</other>
   <other type="fjournal">Transactions of the American Mathematical
       Society</other>
@@ -2277,6 +2348,7 @@
   <mrnumber>0376827 (51 #13002)</mrnumber>
   <mrclass>20-04</mrclass>
   <mrreviewer>F. Levin</mrreviewer>
+  <doi>10.1007/978-3-662-21571-5_32</doi>
   <other type="reviews">MR 49#9054, Zbl 282.00012</other>
 </inproceedings></entry>
 
@@ -2291,6 +2363,7 @@
   <pages>191&ndash;199</pages>
   <publisher>ACM Press</publisher>
   <crossref>ISSAC91</crossref>
+  <doi>10.1145/120694.120723</doi>
 </inproceedings></entry>
 
 <entry id="HM97"><article>
@@ -2308,6 +2381,7 @@
   <issn>0747-7171</issn>
   <mrnumber>1484488 (98g:65039)</mrnumber>
   <mrclass>65F30 (65Y20)</mrclass>
+  <doi>10.1006/jsco.1996.0141</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -2336,6 +2410,7 @@
   <mrnumber>586047 (82d:20002)</mrnumber>
   <mrclass>20-04 (20F50)</mrclass>
   <mrreviewer>Colin M. Campbell</mrreviewer>
+  <doi>10.1007/bfb0091271</doi>
   <other type="reviews">MR 81j:20002, Zbl 424.00008</other>
 </incollection></entry>
 
@@ -2378,6 +2453,7 @@
   <mrnumber>1039540 (90k:20046)</mrnumber>
   <mrclass>20D30</mrclass>
   <mrreviewer>David Gluck</mrreviewer>
+  <doi>10.1216/RMJ-1989-19-4-1003</doi>
   <other type="coden">RMJMAE</other>
   <other type="fjournal">The Rocky Mountain Journal of Mathematics</other>
 </article></entry>
@@ -2409,6 +2485,7 @@
   <mrnumber>1364180 (96m:20052)</mrnumber>
   <mrclass>20F10 (03D40 20-04 68Q40)</mrclass>
   <mrreviewer>Sarah E. Rees</mrreviewer>
+  <doi>10.1090/dimacs/025/05</doi>
 </incollection></entry>
 
 <entry id="HLOR96a"><article>
@@ -2429,6 +2506,7 @@
   <mrnumber>1407872 (97m:20021)</mrnumber>
   <mrclass>20C40 (20B40)</mrclass>
   <mrreviewer>Wolfgang Lempken</mrreviewer>
+  <doi>10.1006/jabr.1996.0286</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -2450,6 +2528,7 @@
   <mrnumber>1407871 (97m:20020)</mrnumber>
   <mrclass>20C40 (20B40)</mrclass>
   <mrreviewer>Wolfgang Lempken</mrreviewer>
+  <doi>10.1006/jabr.1996.0285</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -2530,6 +2609,7 @@
   <mrnumber>1829479 (2002e:20064)</mrnumber>
   <mrclass>20F05 (20-04)</mrclass>
   <mrreviewer>Sarah E. Rees</mrreviewer>
+  <doi>10.1515/9783110872743.183</doi>
 </incollection></entry>
 
 <entry id="HR99b"><article>
@@ -2548,6 +2628,7 @@
   <mrnumber>1775892 (2002j:20061)</mrnumber>
   <mrclass>20F05</mrclass>
   <mrreviewer>E. F. Robertson</mrreviewer>
+  <doi>10.1017/S0004972700018529</doi>
   <other type="coden">ALNBAB</other>
   <other type="fjournal">Bulletin of the Australian Mathematical
       Society</other>
@@ -2610,6 +2691,7 @@
   <location>Rostock, Germany</location>
   <mrnumber>1805183</mrnumber>
   <mrclass>20-04 (68W30)</mrclass>
+  <doi>10.1145/281508.281612</doi>
   <other type="source">ACM Order No.: 505980, ACM member price $25</other>
 </inproceedings></entry>
 
@@ -2627,6 +2709,7 @@
   <mrnumber>1681348 (2000a:20001)</mrnumber>
   <mrclass>20-04 (20D30)</mrclass>
   <mrreviewer>D. F. Holt</mrreviewer>
+  <doi>10.1006/jsco.1998.0260</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -2645,6 +2728,7 @@
   <mrnumber>1659847 (2001a:20006)</mrnumber>
   <mrclass>20B40</mrclass>
   <mrreviewer>Alberto Delgado</mrreviewer>
+  <doi>10.1090/S0025-5718-99-01157-6</doi>
   <other type="coden">MCMPAF</other>
   <other type="fjournal">Mathematics of Computation</other>
 </article></entry>
@@ -2664,6 +2748,7 @@
   <mrnumber>1917425 (2003i:20049)</mrnumber>
   <mrclass>20F05 (20C34 20C40 68W30)</mrclass>
   <mrreviewer>Dmitrii V. Pasechnik</mrreviewer>
+  <doi>10.1080/10586458.2001.10504457</doi>
   <other type="fjournal">Experimental Mathematics</other>
 </article></entry>
 
@@ -2681,6 +2766,7 @@
   <mrnumber>2168238 (2006e:20004)</mrnumber>
   <mrclass>20B10 (20B35)</mrclass>
   <mrreviewer>J. Quistorff</mrreviewer>
+  <doi>10.1016/j.jsc.2004.08.002</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -2696,6 +2782,7 @@
   <mrnumber>0323842 (48 #2197)</mrnumber>
   <mrclass>17BXX</mrclass>
   <mrreviewer>F. W. Lemire</mrreviewer>
+  <doi>10.1007/978-1-4612-6398-2</doi>
   <other type="pages">xii+169</other>
 </book></entry>
 
@@ -2832,6 +2919,7 @@
   <mrnumber>1272584 (95b:20069)</mrnumber>
   <mrclass>20G40 (20F05)</mrclass>
   <mrreviewer>Jia-Chen Ye</mrreviewer>
+  <doi>10.1006/jabr.1994.1103</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -2946,6 +3034,7 @@
   <mrnumber>560412 (81j:20066)</mrnumber>
   <mrclass>20H15 (17B35 20G05 22E47)</mrclass>
   <mrreviewer>Vinay V. Deodhar</mrreviewer>
+  <doi>10.1007/BF01390031</doi>
   <other type="coden">INVMBH</other>
   <other type="fjournal">Inventiones Mathematicae</other>
 </article></entry>
@@ -2966,6 +3055,7 @@
   <issn>0092-7872</issn>
   <mrnumber>1842506 (2002e:20025)</mrnumber>
   <mrclass>20C33 (20D06)</mrclass>
+  <doi>10.1081/AGB-100000808</doi>
   <other type="coden">COALDM</other>
   <other type="fjournal">Communications in Algebra</other>
 </article></entry>
@@ -3004,6 +3094,7 @@
   <mrnumber>1023806 (91c:20030)</mrnumber>
   <mrclass>20D06 (20C05 20D60)</mrclass>
   <mrreviewer>P. Fong</mrreviewer>
+  <doi>10.1112/plms/s3-60.1.89</doi>
   <other type="coden">PLMTAL</other>
   <other type="fjournal">Proceedings of the London Mathematical Society. Third
       Series</other>
@@ -3061,6 +3152,7 @@
   <volume>76</volume>
   <pages>63&ndash;73</pages>
   <address>Providence, R.I.</address>
+  <doi>10.1090/trans2/076/04</doi>
 </incollection></entry>
 
 <entry id="TACP2"><book>
@@ -3170,6 +3262,7 @@
   <mrnumber>1075430 (92b:20021)</mrnumber>
   <mrclass>20D10 (68Q25)</mrclass>
   <mrreviewer>M. Greendlinger</mrreviewer>
+  <doi>10.1016/S0747-7171(08)80081-8</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -3190,6 +3283,7 @@
   <mrnumber>682664 (84a:12002)</mrnumber>
   <mrclass>12-04 (12A20 68C20 68C25)</mrclass>
   <mrreviewer>Daniel Lazard</mrreviewer>
+  <doi>10.1007/BF01457454</doi>
   <other type="coden">MAANA3</other>
   <other type="fjournal">Mathematische Annalen</other>
 </article></entry>
@@ -3211,6 +3305,7 @@
   <mrnumber>572868 (82i:20004)</mrnumber>
   <mrclass>20-04 (20F05)</mrclass>
   <mrreviewer>Colin M. Campbell</mrreviewer>
+  <doi>10.2307/2006206</doi>
   <other type="coden">MCMPAF</other>
   <other type="fjournal">Mathematics of Computation</other>
   <other type="reviews">MR 82i:20004 (Colin M. Campbell), Zbl 444.20001 (J.
@@ -3233,6 +3328,7 @@
   <mrnumber>1146516 (93c:68043)</mrnumber>
   <mrclass>68Q40 (20B40)</mrclass>
   <mrreviewer>Jean Moulin Ollagnier</mrreviewer>
+  <doi>10.1016/S0747-7171(08)80103-4</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -3277,6 +3373,7 @@
   <issn>0747-7171</issn>
   <mrnumber>1445430 (97m:68113)</mrnumber>
   <mrclass>68Q40 (20B05)</mrclass>
+  <doi>10.1006/jsco.1996.0092</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -3294,6 +3391,7 @@
   <mrnumber>630610 (83a:20053)</mrnumber>
   <mrclass>20G05 (14L30)</mrclass>
   <mrreviewer>S. I. Gelʹfand</mrreviewer>
+  <doi>10.1016/0021-8693(81)90188-5</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -3312,6 +3410,7 @@
   <mrnumber>742472 (86j:20038)</mrnumber>
   <mrclass>20G05 (14L20 20C15)</mrclass>
   <mrreviewer>Bhama Srinivasan</mrreviewer>
+  <doi>10.1515/9781400881772</doi>
   <other type="pages">xxi+384</other>
 </book></entry>
 
@@ -3339,6 +3438,7 @@
   <mrnumber>1112157 (92g:20025)</mrnumber>
   <mrclass>20C40</mrclass>
   <mrreviewer>Wolfgang Knapp</mrreviewer>
+  <doi>10.1007/978-3-0348-8658-1_3</doi>
 </inproceedings></entry>
 
 <entry id="Mac81"><article>
@@ -3355,6 +3455,7 @@
   <mrnumber>615131 (82j:20092)</mrnumber>
   <mrclass>20G40</mrclass>
   <mrreviewer>Naohisa Shimomura</mrreviewer>
+  <doi>10.1017/S0004972700006882</doi>
   <other type="coden">ALNBAB</other>
   <other type="fjournal">Bulletin of the Australian Mathematical
       Society</other>
@@ -3399,6 +3500,7 @@
   <mrnumber>1429878 (98h:20019)</mrnumber>
   <mrclass>20C99 (20F55 20G40)</mrclass>
   <mrreviewer>François Digne</mrreviewer>
+  <doi>10.1007/978-1-4612-4124-9_12</doi>
 </inproceedings></entry>
 
 <entry id="MS85"><article>
@@ -3416,6 +3518,7 @@
   <mrnumber>797178 (87a:12002)</mrnumber>
   <mrclass>12-04 (11R32 11Y40)</mrclass>
   <mrreviewer>Hale F. Trotter</mrreviewer>
+  <doi>10.1016/0022-314X(85)90022-8</doi>
   <other type="coden">JNUTA9</other>
   <other type="fjournal">Journal of Number Theory</other>
 </article></entry>
@@ -3436,6 +3539,7 @@
   <mrnumber>0424950 (54 #12908)</mrnumber>
   <mrclass>20F05</mrclass>
   <mrreviewer>N. S. Mendelsohn</mrreviewer>
+  <doi>10.1017/S0017089500003025</doi>
   <other type="fjournal">Glasgow Mathematical Journal</other>
   <other type="reviews">MR 54 # 12908 (N.&nbsp;S. Mendelsohn), Zbl 348.20029
                       (Summary)</other>
@@ -3456,6 +3560,7 @@
   <issn>0004-9727</issn>
   <mrnumber>1012835 (91i:20001)</mrnumber>
   <mrclass>20-04 (20D10)</mrclass>
+  <doi>10.1017/S0004972700004378</doi>
   <other type="coden">ALNBAB</other>
   <other type="fjournal">Bulletin of the Australian Mathematical
       Society</other>
@@ -3503,6 +3608,7 @@
   <issn>0025-5718</issn>
   <mrnumber>777282 (86e:11121)</mrnumber>
   <mrclass>11Y16</mrclass>
+  <doi>10.2307/2007970</doi>
   <other type="coden">MCMPAF</other>
   <other type="fjournal">Mathematics of Computation</other>
 </article></entry>
@@ -3580,6 +3686,7 @@
   <mrnumber>1390378 (97e:20066)</mrnumber>
   <mrclass>20G15</mrclass>
   <mrreviewer>Martin W. Liebeck</mrreviewer>
+  <doi>10.1080/00927879608825704</doi>
   <other type="coden">COALDM</other>
   <other type="fjournal">Communications in Algebra</other>
 </article></entry>
@@ -3624,6 +3731,7 @@
   <mrnumber>679153 (84f:20004)</mrnumber>
   <mrclass>20-04 (20-02)</mrclass>
   <mrreviewer>George Havas</mrreviewer>
+  <doi>10.1017/cbo9780511661884.004</doi>
   <other type="reviews">MR 84f:20004 (George Havas), Zbl 489.20003 (G.
       Butler)</other>
 </inproceedings></entry>
@@ -3673,6 +3781,7 @@
   <mrnumber>1265024 (95k:20081)</mrnumber>
   <mrclass>20H20 (11E57)</mrclass>
   <mrreviewer>V. D. Mazurov</mrreviewer>
+  <doi>10.1090/memo/0556</doi>
   <other type="coden">MAMCAU</other>
   <other type="fjournal">Memoirs of the American Mathematical Society</other>
   <other type="journal">Mem. Amer. Math. Soc.</other>
@@ -3753,6 +3862,7 @@
   <mrnumber>0453862 (56 #12115)</mrnumber>
   <mrclass>20D15</mrclass>
   <mrreviewer>Bruce W. King</mrreviewer>
+  <doi>10.1007/bfb0087814</doi>
   <other type="reviews">MR 56 # 12115 (Bruce W. King), Zbl no ref</other>
 </inproceedings></entry>
 
@@ -3770,6 +3880,7 @@
   <mrnumber>1037607 (90j:20068)</mrnumber>
   <mrclass>20F05</mrclass>
   <mrreviewer>D. L. Johnson</mrreviewer>
+  <doi>10.1007/BF01188513</doi>
   <other type="coden">ACVMAL</other>
   <other type="fjournal">Archiv der Mathematik</other>
 </article></entry>
@@ -3795,6 +3906,7 @@
   <mrnumber>981861 (90b:20002)</mrnumber>
   <mrclass>20-04 (20D15)</mrclass>
   <mrreviewer>J. McKay</mrreviewer>
+  <doi>10.1515/9783110848397-033</doi>
 </inproceedings></entry>
 
 <entry id="Noe02"><mastersthesis>
@@ -3825,6 +3937,7 @@
   <mrnumber>1075431 (91j:20050)</mrnumber>
   <mrclass>20D15</mrclass>
   <mrreviewer>È. M. Palʹchik</mrreviewer>
+  <doi>10.1016/S0747-7171(08)80082-X</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -3841,6 +3954,7 @@
   <issn>0021-8693</issn>
   <mrnumber>1128656 (93e:20029)</mrnumber>
   <mrclass>20D15 (20-04)</mrclass>
+  <doi>10.1016/0021-8693(91)90261-6</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -3900,6 +4014,7 @@
   <mrnumber>1419133 (97k:20002)</mrnumber>
   <mrclass>20-04 (20D15 20F05)</mrclass>
   <mrreviewer>Colin M. Campbell</mrreviewer>
+  <doi>10.1142/S0218196796000337</doi>
   <other type="fjournal">International Journal of Algebra and
       Computation</other>
 </article></entry>
@@ -3939,6 +4054,7 @@
   <mrnumber>1193087 (94c:20039)</mrnumber>
   <mrclass>20D30</mrclass>
   <mrreviewer>David Gluck</mrreviewer>
+  <doi>10.1007/BF01194232</doi>
   <other type="coden">ACVMAL</other>
   <other type="fjournal">Archiv der Mathematik</other>
 </article></entry>
@@ -4008,6 +4124,7 @@
   <mrnumber>1292779 (95g:20012)</mrnumber>
   <mrclass>20C30 (20C15 20F55)</mrclass>
   <mrreviewer>Arun Ram</mrreviewer>
+  <doi>10.1006/jabr.1994.1243</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -4034,6 +4151,7 @@
   <mrnumber>1429879 (98a:20008)</mrnumber>
   <mrclass>20C15 (20F55)</mrclass>
   <mrreviewer>Robert Bédard</mrreviewer>
+  <doi>10.1007/978-1-4612-4124-9_13</doi>
 </inproceedings></entry>
 
 <entry id="Pfe97"><article>
@@ -4051,6 +4169,7 @@
   <mrnumber>1481593 (98h:20032)</mrnumber>
   <mrclass>20D30 (20D08)</mrclass>
   <mrreviewer>A. S. Kondratʹev</mrreviewer>
+  <doi>10.1080/10586458.1997.10504613</doi>
   <other type="fjournal">Experimental Mathematics</other>
 </article></entry>
 
@@ -4087,6 +4206,7 @@
   <mrnumber>812182 (87c:20020)</mrnumber>
   <mrclass>20C10 (20G40)</mrclass>
   <mrreviewer>Wolfgang Knapp</mrreviewer>
+  <doi>10.1016/0021-8693(85)90086-9</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -4104,6 +4224,7 @@
   <mrnumber>1344572 (96h:15016)</mrnumber>
   <mrclass>15A24</mrclass>
   <mrreviewer>M. C. Chaki</mrreviewer>
+  <doi>10.1016/0024-3795(95)00156-L</doi>
   <other type="coden">LAAPAW</other>
   <other type="fjournal">Linear Algebra and its Applications</other>
 </article></entry>
@@ -4124,6 +4245,7 @@
   <mrnumber>1265024 (95k:20081)</mrnumber>
   <mrclass>20H20 (11E57)</mrclass>
   <mrreviewer>V. D. Mazurov</mrreviewer>
+  <doi>10.1090/memo/0556</doi>
   <other type="coden">MAMCAU</other>
   <other type="fjournal">Memoirs of the American Mathematical Society</other>
   <other type="journal">Mem. Amer. Math. Soc.</other>
@@ -4180,6 +4302,7 @@
   <mrnumber>0444789 (56 #3137a)</mrnumber>
   <mrclass>20G05</mrclass>
   <mrreviewer>Wolfgang Knapp</mrreviewer>
+  <doi>10.2307/2006436</doi>
   <other type="fjournal">Mathematics of Computation</other>
 </article></entry>
 
@@ -4199,6 +4322,7 @@
   <mrnumber>0444790 (56 #3137b)</mrnumber>
   <mrclass>20G05</mrclass>
   <mrreviewer>Wolfgang Knapp</mrreviewer>
+  <doi>10.2307/2006437</doi>
   <other type="fjournal">Mathematics of Computation</other>
 </article></entry>
 
@@ -4236,6 +4360,7 @@
   <mrnumber>551303 (81b:20012a)</mrnumber>
   <mrclass>20C10</mrclass>
   <mrreviewer>Wolfgang Knapp</mrreviewer>
+  <doi>10.2307/2006233</doi>
   <other type="coden">MCMPAF</other>
   <other type="fjournal">Mathematics of Computation</other>
 </article></entry>
@@ -4258,6 +4383,7 @@
   <mrnumber>551304 (81b:20012b)</mrnumber>
   <mrclass>20C10</mrclass>
   <mrreviewer>Wolfgang Knapp</mrreviewer>
+  <doi>10.2307/2006234</doi>
   <other type="coden">MCMPAF</other>
   <other type="fjournal">Mathematics of Computation</other>
 </article></entry>
@@ -4279,6 +4405,7 @@
   <mrnumber>551305 (81b:20012c)</mrnumber>
   <mrclass>20C10</mrclass>
   <mrreviewer>Wolfgang Knapp</mrreviewer>
+  <doi>10.1090/S0025-5718-1980-0551305-0</doi>
   <other type="coden">MCMPAF</other>
   <other type="fjournal">Mathematics of Computation</other>
 </article></entry>
@@ -4297,6 +4424,7 @@
   <mrnumber>908420 (89c:11183)</mrnumber>
   <mrclass>11Y16 (11H06 11R27 11Y05 68Q20)</mrclass>
   <mrreviewer>Hans G. Kopetzky</mrreviewer>
+  <doi>10.1016/S0747-7171(87)80061-5</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -4315,6 +4443,7 @@
   <mrnumber>1134480 (93c:20029)</mrnumber>
   <mrclass>20C30 (05E05 16W30 17B37)</mrclass>
   <mrreviewer>Jie Du</mrreviewer>
+  <doi>10.1007/BF01243921</doi>
   <other type="coden">INVMBH</other>
   <other type="fjournal">Inventiones Mathematicae</other>
 </article></entry>
@@ -4383,6 +4512,7 @@
                       transformations</keywords>
   <mrnumber>961370 (89h:68076)</mrnumber>
   <mrclass>68Q40 (20F05)</mrclass>
+  <doi>10.1016/S0747-7171(88)80021-X</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -4402,6 +4532,7 @@
   <mrnumber>1976576 (2004e:20002)</mrnumber>
   <mrclass>20B15</mrclass>
   <mrreviewer>Xianhua Li</mrreviewer>
+  <doi>10.1016/S0747-7171(03)00031-2</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -4419,6 +4550,7 @@
   <mrnumber>2166801 (2006e:20005)</mrnumber>
   <mrclass>20B15</mrclass>
   <mrreviewer>Michael Giudici</mrreviewer>
+  <doi>10.1016/j.jalgebra.2005.04.017</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -4437,6 +4569,7 @@
   <mrnumber>922391 (89b:20010)</mrnumber>
   <mrclass>20B05</mrclass>
   <mrreviewer>Martin W. Liebeck</mrreviewer>
+  <doi>10.1016/S0747-7171(87)80068-8</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -4455,6 +4588,7 @@
   <mrnumber>1615330 (99d:20078)</mrnumber>
   <mrclass>20G40</mrclass>
   <mrreviewer>A. G. Earnest</mrreviewer>
+  <doi>10.1006/jsco.1997.0180</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -4471,6 +4605,7 @@
   <mrnumber>0310051 (46 #9154)</mrnumber>
   <mrclass>20C20</mrclass>
   <mrreviewer>H. K. Farahat</mrreviewer>
+  <doi>10.2307/1996070</doi>
   <other type="fjournal">Transactions of the American Mathematical
       Society</other>
 </article></entry>
@@ -4490,6 +4625,7 @@
   <mrnumber>1075426 (91j:20036)</mrnumber>
   <mrclass>20C40 (20-04 20C15 68Q40)</mrclass>
   <mrreviewer>Jamshid Moori</mrreviewer>
+  <doi>10.1016/S0747-7171(08)80077-6</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -4539,6 +4675,7 @@
   <mrnumber>1649697 (2000e:20008)</mrnumber>
   <mrclass>20B40 (20-04 68W30)</mrclass>
   <mrreviewer>Miguel Á. Borges-Trenard</mrreviewer>
+  <doi>10.1023/A:1005911125383</doi>
   <other type="coden">AAMADV</other>
   <other type="fjournal">Acta Applicandae Mathematicae. An International
       Survey Journal
@@ -4568,6 +4705,7 @@
   <mrnumber>0059914 (15,600b)</mrnumber>
   <mrclass>20.0X</mrclass>
   <mrreviewer>H. S. M. Coxeter</mrreviewer>
+  <doi>10.4153/CJM-1954-028-3</doi>
 </article></entry>
 
 <entry id="Sho92"><book>
@@ -4585,6 +4723,7 @@
   <mrnumber>1176516 (93g:20006)</mrnumber>
   <mrclass>20B15 (20B35 20B40 20F16)</mrclass>
   <mrreviewer>A. S. Kondratʹev</mrreviewer>
+  <doi>10.1007/bfb0090195</doi>
   <other type="pages">x+145</other>
 </book></entry>
 
@@ -4634,6 +4773,7 @@
   <mrnumber>1075432 (91m:20011)</mrnumber>
   <mrclass>20B40</mrclass>
   <mrreviewer>Gerhard Hiss</mrreviewer>
+  <doi>10.1016/S0747-7171(08)80083-1</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
 </article></entry>
 
@@ -4675,6 +4815,7 @@
   <crossref>ISSAC97</crossref>
   <mrnumber>1810006</mrnumber>
   <mrclass>68W30 (20D45)</mrclass>
+  <doi>10.1145/258726.258857</doi>
 </inproceedings></entry>
 
 <entry id="Sog89"><manual>
@@ -4716,6 +4857,7 @@
   <isbn>0-8218-6599-4</isbn>
   <mrnumber>1235810</mrnumber>
   <mrclass>05C85 (20B40)</mrclass>
+  <doi>10.1090/dimacs/011/20</doi>
 </inproceedings></entry>
 
 <entry id="Sou94"><article>
@@ -4735,6 +4877,7 @@
   <mrnumber>1213836 (94i:20091)</mrnumber>
   <mrclass>20H15 (11E12 20C10 20C40)</mrclass>
   <mrreviewer>Alexander W. Mason</mrreviewer>
+  <doi>10.2307/2153579</doi>
   <other type="coden">MCMPAF</other>
   <other type="fjournal">Mathematics of Computation</other>
 </article></entry>
@@ -4787,6 +4930,7 @@
   <mrnumber>1023791 (91a:20022)</mrnumber>
   <mrclass>20C30 (20C15)</mrclass>
   <mrreviewer>A. Kerber</mrreviewer>
+  <doi>10.2140/pjm.1989.140.353</doi>
   <other type="coden">PJMAAI</other>
   <other type="fjournal">Pacific Journal of Mathematics</other>
 </article></entry>
@@ -4878,6 +5022,7 @@
   <mrnumber>1075434 (92c:20065)</mrnumber>
   <mrclass>20F12 (20-04 20D15 20F18)</mrclass>
   <mrreviewer>M. Greendlinger</mrreviewer>
+  <doi>10.1016/S0747-7171(08)80085-5</doi>
   <other type="fjournal">Journal of Symbolic Computation</other>
   <other type="publisher">Academic Press</other>
 </article></entry>
@@ -4982,6 +5127,7 @@
   <mrnumber>1842416 (2002e:20032)</mrnumber>
   <mrclass>20D08</mrclass>
   <mrreviewer>Hiroyoshi Yamaki</mrreviewer>
+  <doi>10.1081/AGB-100001687</doi>
   <other type="coden">COALDM</other>
   <other type="fjournal">Communications in Algebra</other>
 </article></entry>
@@ -4999,6 +5145,7 @@
   <issn>0021-8693</issn>
   <mrnumber>1409225 (98e:20025)</mrnumber>
   <mrclass>20D08</mrclass>
+  <doi>10.1006/jabr.1996.0271</doi>
   <other type="coden">JALGA4</other>
   <other type="fjournal">Journal of Algebra</other>
 </article></entry>
@@ -5047,6 +5194,7 @@
   <mrnumber>1041893 (91b:11040)</mrnumber>
   <mrclass>11E25</mrclass>
   <mrreviewer>K. S. Williams</mrreviewer>
+  <doi>10.2307/2323918</doi>
   <other type="coden">AMMYAE</other>
   <other type="fjournal">The American Mathematical Monthly</other>
 </article></entry>
@@ -5488,7 +5636,7 @@
   <year>1911</year>
   <volume>139</volume>
   <pages>155–250</pages>
-  <url>http://www.digizeitschriften.de/resolveppn/GDZPPN002167298</url>
+  <doi>10.1515/crll.1911.139.155</doi>
   <other type="jfm">42.0154.02</other>
 </article></entry>
 
