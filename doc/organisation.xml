@@ -646,7 +646,7 @@ references again.
 <P/>
 The 96 437 groups without normal Sylow subgroup are determined using the
 Frattini extension method. As described in layer 2 they can be stored by
-encoding the relators of a pc presentation as long integer. However, the
+encoding the relators of a pc presentation as a long integer. However, the
 relators corresponding to the Frattini factors of the groups are known.
 Thus it is sufficient to store the relators of the Frattini factors once
 for all groups with this factor and encode the remaining relators only.
@@ -774,7 +774,7 @@ layer.
 <Section Label="Concluding remarks">
 <Heading>Concluding remarks</Heading>
 
-The compression of group data for layer 2 has been developed long ago. A
+The compression of group data for layer 2 was developed long ago. A
 first version has been used in the <M>p</M>-group generation algorithm and
 thus to encode the 2- and 3-groups library of &GAP;&nbsp;3. This
 compression is described in <Cite Key="BescheEick98"/>.
