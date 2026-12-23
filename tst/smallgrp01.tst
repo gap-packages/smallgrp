@@ -103,12 +103,30 @@ gap> SmallGroupsInformation( 32 );
   IdSmallGroup is available for this size. 
  
 
-# doc/../gap/small.gd:1041-1050
+# doc/../gap/small.gd:1046-1073
 gap> r := SmallGroupsInformationRecord( 32 );;
 gap> r.number;
 51
+gap> r.layer;  r.layerNumber;  r.idAvailable;
+"SmallGrp"
+2
+true
+gap> r.indexed;
+[ "IsAbelian", "IsNilpotentGroup", "IsSupersolvableGroup", "IsSolvableGroup", 
+  "PClassPGroup", "RankPGroup", "FrattinifactorSize", "FrattinifactorId" ]
+gap> r.sortedBy;
+"rank"
 gap> r.ranges[ 2 ];
 rec( from := 2, text := "rank 2", to := 20, values := rec( RankPGroup := 2 ) )
+gap> for x in SmallGroupsInformationRecord( 1920 ).ranges do
+>      Print( x.from, " - ", x.to, ": ", x.text, "\n" );
+>    od;
+1 - 2328: nilpotent
+2329 - 236344: non-nilpotent with normal Hall (3,5)-subgroup
+236345 - 240416: solvable without normal Hall (3,5)-subgroup
+240417 - 241004: not solvable
+gap> SmallGroupsInformationRecord( 1920 ).ranges[ 3 ].values;
+rec( IsNilpotentGroup := false, IsSolvableGroup := true )
 gap> r.sources;
 [ "OBr90", "JNO90", "OBr91", "BescheEick98", "BescheEick1000", 
   "BescheEick768" ]

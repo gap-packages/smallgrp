@@ -1008,7 +1008,8 @@ DeclareGlobalFunction( "SmallGroupsInformation" );
 ##  <Mark><C>indexed</C></Mark>
 ##  <Item>
 ##    the names of the selection criteria that the selection functions know
-##    for this order without constructing groups.
+##    for this order without constructing groups, for example
+##    <C>[ "IsAbelian", "RankPGroup" ]</C>.
 ##  </Item>
 ##  <Mark><C>ranges</C></Mark>
 ##  <Item>
@@ -1017,11 +1018,15 @@ DeclareGlobalFunction( "SmallGroupsInformation" );
 ##    and the last index of a range of groups; <C>text</C>, a description
 ##    of what these groups have in common; and <C>values</C>, a record
 ##    mapping names of attributes to the value that all these groups have.
+##    For example, the groups 2 to 20 of order 32 have rank 2, so there
+##    <C>text</C> is <C>"rank 2"</C> and <C>values</C> is
+##    <C>rec( RankPGroup := 2 )</C>. Not everything that <C>text</C> says
+##    need be the value of an attribute.
 ##  </Item>
 ##  <Mark><C>sortedBy</C></Mark>
 ##  <Item>
 ##    optional, a description of the invariant by which the groups are
-##    sorted.
+##    sorted, for example <C>"rank"</C> or <C>"Frattini factor"</C>.
 ##  </Item>
 ##  <Mark><C>comment</C></Mark>
 ##  <Item>
@@ -1042,8 +1047,26 @@ DeclareGlobalFunction( "SmallGroupsInformation" );
 ##  gap> r := SmallGroupsInformationRecord( 32 );;
 ##  gap> r.number;
 ##  51
+##  gap> r.layer;  r.layerNumber;  r.idAvailable;
+##  "SmallGrp"
+##  2
+##  true
+##  gap> r.indexed;
+##  [ "IsAbelian", "IsNilpotentGroup", "IsSupersolvableGroup", "IsSolvableGroup", 
+##    "PClassPGroup", "RankPGroup", "FrattinifactorSize", "FrattinifactorId" ]
+##  gap> r.sortedBy;
+##  "rank"
 ##  gap> r.ranges[ 2 ];
 ##  rec( from := 2, text := "rank 2", to := 20, values := rec( RankPGroup := 2 ) )
+##  gap> for x in SmallGroupsInformationRecord( 1920 ).ranges do
+##  >      Print( x.from, " - ", x.to, ": ", x.text, "\n" );
+##  >    od;
+##  1 - 2328: nilpotent
+##  2329 - 236344: non-nilpotent with normal Hall (3,5)-subgroup
+##  236345 - 240416: solvable without normal Hall (3,5)-subgroup
+##  240417 - 241004: not solvable
+##  gap> SmallGroupsInformationRecord( 1920 ).ranges[ 3 ].values;
+##  rec( IsNilpotentGroup := false, IsSolvableGroup := true )
 ##  gap> r.sources;
 ##  [ "OBr90", "JNO90", "OBr91", "BescheEick98", "BescheEick1000", 
 ##    "BescheEick768" ]
@@ -1118,8 +1141,8 @@ DeclareGlobalFunction( "SmallGroupsInformationRecord" );
 ##  </Item>
 ##  <Mark><C>informationRecord</C></Mark>
 ##  <Item>
-##    optional, a function
-##    <C>( <A>order</A>, <A>inforec</A>, <A>number</A> )</C> returning
+##    optional, a function taking three arguments
+##    <A>order</A>, <A>inforec</A>, <A>number</A>, and which returns
 ##    <K>fail</K> or a record with some of the components <C>ranges</C>,
 ##    <C>sortedBy</C>, <C>comment</C>, <C>sources</C> and
 ##    <C>description</C> described in
