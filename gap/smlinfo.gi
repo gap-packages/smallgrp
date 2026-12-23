@@ -392,7 +392,8 @@ SMALL_GROUPS_INFORMATION_RECORDS[ 11 ] := function( size, smav, num )
         text := fail;
         if smav.types[ i ] = "p-autos" then
             PrintTo( out, " have a normal Sylow ", q,"-subgroup. \n");
-            text := Concatenation( "normal Sylow ", String( q ), "-subgroup" );
+            text := Concatenation( "non-nilpotent with normal Sylow ",
+                                   String( q ), "-subgroup" );
         elif smav.types[ i ] = "none-p-nil" then
             PrintTo( out, " have no normal Sylow subgroup. \n");
             text := "no normal Sylow subgroup";
@@ -406,8 +407,8 @@ SMALL_GROUPS_INFORMATION_RECORDS[ 11 ] := function( size, smav, num )
         fi;
         if text <> fail then
             Add( r.ranges, SMALL_GROUPS_INFO_RANGE( smav.pos[ i ] + 1,
-                                                    smav.pos[ i + 1 ], text,
-                                                    rec() ) );
+                               smav.pos[ i + 1 ], text,
+                               rec( IsNilpotentGroup := false ) ) );
         fi;
     od;
 
@@ -464,21 +465,23 @@ SMALL_GROUPS_INFORMATION_RECORDS[ 12 ] := function( size, smav, num )
                 "non-nilpotent with normal Sylow 3-subgroup",
                 rec( IsNilpotentGroup := false ) ],
               [ 153313, 157877, "have no normal Sylow 3-subgroup",
-                "no normal Sylow 3-subgroup", rec() ] ] );
+                "no normal Sylow 3-subgroup",
+                rec( IsNilpotentGroup := false ) ] ] );
     fi;
 
     return SMALL_GROUPS_INFO_FIXED(
         "  They are sorted using Hall subgroups. \n",
         "Hall subgroups",
         [ [ 1, 2328, "are the nilpotent groups", "nilpotent",
-            rec( IsNilpotentGroup := true ) ],
+            rec( IsNilpotentGroup := true, IsSolvableGroup := true ) ],
           [ 2329, 236344, "have a normal Hall (3,5)-subgroup",
-            "normal Hall (3,5)-subgroup", rec() ],
+            "non-nilpotent with normal Hall (3,5)-subgroup",
+            rec( IsNilpotentGroup := false, IsSolvableGroup := true ) ],
           [ 236345, 240416, "are solvable without normal Hall (3,5)-subgroup",
             "solvable without normal Hall (3,5)-subgroup",
-            rec( IsSolvableGroup := true ) ],
+            rec( IsNilpotentGroup := false, IsSolvableGroup := true ) ],
           [ 240417, 241004, "are not solvable", "not solvable",
-            rec( IsSolvableGroup := false ) ] ] );
+            rec( IsNilpotentGroup := false, IsSolvableGroup := false ) ] ] );
 end;
 
 #############################################################################
@@ -491,11 +494,14 @@ SMALL_GROUPS_INFORMATION_RECORDS[ 14 ] := function( size, smav, num )
         [ [ 1, 10494213, "are the nilpotent groups", "nilpotent",
             rec( IsNilpotentGroup := true ) ],
           [ 10494214, 408526597, "have a normal Sylow 3-subgroup",
-            "normal Sylow 3-subgroup", rec() ],
+            "non-nilpotent with normal Sylow 3-subgroup",
+            rec( IsNilpotentGroup := false ) ],
           [ 408526598, 408544625, "have a normal Sylow 2-subgroup",
-            "normal Sylow 2-subgroup", rec() ],
+            "non-nilpotent with normal Sylow 2-subgroup",
+            rec( IsNilpotentGroup := false ) ],
           [ 408544626, 408641062, "have no normal Sylow subgroup",
-            "no normal Sylow subgroup", rec() ] ] );
+            "no normal Sylow subgroup",
+            rec( IsNilpotentGroup := false ) ] ] );
 end;
 
 #############################################################################
@@ -665,7 +671,7 @@ SMALL_GROUPS_INFORMATION_RECORDS[ 24 ] := function( size, smav, num )
             text := Concatenation( "socle C_", String( size / c ),
                                    " and factor C_", String( c ) );
             Add( r.ranges, SMALL_GROUPS_INFO_RANGE( i + 1, i + set.number,
-                                                    text, rec() ) );
+                               text, rec( IsAbelian := false ) ) );
         fi;
         i := i + set.number;
     od;
@@ -759,7 +765,8 @@ SMALL_GROUPS_INFORMATION_RECORDS[ 25 ] := function( size, smav, num )
         fi;
       fi;
       Add( r.ranges, SMALL_GROUPS_INFO_RANGE( i + 1, i + set.number, text,
-                                              rec() ) );
+               rec( IsSolvableGroup := set.psl_p = 1,
+                    FrattinifactorSize := size / set.size_phi ) ) );
       i := i + set.number;
     od;
 

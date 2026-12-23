@@ -655,8 +655,8 @@ gap> [ r.layerNumber, r.idAvailable, r.sources ];
 gap> r := SmallGroupsInformationRecord( 1536 );;
 gap> List( r.ranges, x -> [ x.from, x.to, x.text ] );
 [ [ 1, 10494213, "nilpotent" ], 
-  [ 10494214, 408526597, "normal Sylow 3-subgroup" ], 
-  [ 408526598, 408544625, "normal Sylow 2-subgroup" ], 
+  [ 10494214, 408526597, "non-nilpotent with normal Sylow 3-subgroup" ], 
+  [ 408526598, 408544625, "non-nilpotent with normal Sylow 2-subgroup" ], 
   [ 408544626, 408641062, "no normal Sylow subgroup" ] ]
 gap> r := SmallGroupsInformationRecord( 2010 );;
 gap> List( r.ranges, x -> [ x.from, x.to, x.text ] );
@@ -698,9 +698,43 @@ gap> agrees := function( n )
 >      od;
 >      return true;
 >    end;;
-gap> Filtered( [ 32, 96, 512, 1152, 1920, 2010, 2401, 11^4, 7^5 ],
+gap> Filtered( [ 32, 96, 512, 768, 1029, 1152, 1536, 1920, 2010, 2028, 2100,
+>                2401, 2940, 3420, 8820, 11^4, 7^5 ],
 >              n -> agrees( n ) <> true );
 [  ]
+
+# every range of these orders has a value for the property telling the ranges
+# apart, and it holds for the whole range: the ranges with value 'true' have as
+# many groups as the library counts
+gap> r := SmallGroupsInformationRecord( 1920 );;
+gap> List( r.ranges, x -> x.text );
+[ "nilpotent", "non-nilpotent with normal Hall (3,5)-subgroup", 
+  "solvable without normal Hall (3,5)-subgroup", "not solvable" ]
+gap> r.ranges[ 3 ].values;
+rec( IsNilpotentGroup := false, IsSolvableGroup := true )
+gap> counted := function( n, nam )
+>      local ranges, yes;
+>      ranges := SmallGroupsInformationRecord( n ).ranges;
+>      if not ForAll( ranges, x -> IsBound( x.values.( nam ) ) ) then
+>        return false;
+>      fi;
+>      yes := Filtered( ranges, x -> x.values.( nam ) );
+>      return Sum( yes, x -> x.to - x.from + 1 )
+>             = NumberSmallGroups( n, ValueGlobal( nam ), true );
+>    end;;
+gap> Filtered( [ 768, 1029, 1152, 1536, 1920 ],
+>              n -> not counted( n, "IsNilpotentGroup" ) );
+[  ]
+gap> counted( 1920, "IsSolvableGroup" );
+true
+gap> Filtered( [ 2002, 2010 ], n -> not counted( n, "IsAbelian" ) );
+[  ]
+gap> Filtered( [ 2028, 2100, 2940, 3420, 8820 ],
+>              n -> not counted( n, "IsSolvableGroup" ) );
+[  ]
+gap> List( SmallGroupsInformationRecord( 2940 ).ranges,
+>          x -> x.values.FrattinifactorSize );
+[ 210, 420, 1470, 2940, 420, 2940 ]
 
 #
 gap> STOP_TEST("smlinfo.tst");
