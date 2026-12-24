@@ -163,10 +163,10 @@ InstallGlobalFunction( SmallGroupsAddLayer, function( desc )
     known := [ "name", "package", "available", "group", "id", "idAvailable",
                "number", "properties", "information", "informationRecord",
                "select", "count", "before", "after" ];
-    for comp in RecNames( desc ) do
-        if not comp in known then
-            Error( "unknown component <desc>.", comp );
-        fi;
+    # no error: a later version of this package may know further components
+    for comp in Difference( RecNames( desc ), known ) do
+        Info( InfoWarning, 2,
+              "SmallGroupsAddLayer: ignoring unknown component <desc>.", comp );
     od;
     for comp in [ "name", "available", "group" ] do
         if not IsBound( desc.( comp ) ) then

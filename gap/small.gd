@@ -1195,6 +1195,11 @@ DeclareGlobalFunction( "SmallGroupsInformationRecord" );
 ##    <C>"SmallGrp"</C>, which without a wish to the contrary comes first.
 ##  </Item>
 ##  </List>
+##  Unknown components are ignored, so a layer can provide components that
+##  only later versions of this package use. To find misspelled ones, set the
+##  level of <Ref InfoClass="InfoWarning" BookName="ref"/> to 2, which reports
+##  them.
+##  <P/>
 ##  Where two layers cover an order, the one consulted first wins.
 ##  <Log><![CDATA[
 ##  SmallGroupsAddLayer( rec(

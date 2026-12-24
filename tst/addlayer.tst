@@ -75,9 +75,6 @@ gap> SmallGroupsAddLayer( rec( name := "two of them",
 >                              available := ReturnFail,
 >                              group := ReturnFail ) );
 Error, a layer named "two of them" is already registered
-gap> SmallGroupsAddLayer( rec( name := "typo", available := ReturnFail,
->                              group := ReturnFail, ids := ReturnFail ) );
-Error, unknown component <desc>.ids
 gap> SmallGroupsAddLayer( rec( name := "sparse", available := ReturnFail ) );
 Error, <desc>.group must be given
 gap> SmallGroupsAddLayer( 42 );
@@ -382,6 +379,20 @@ gap> List( [ 2128, 2136 ], n -> SmallGroupsInformationRecord( n ).package );
 [ "Loading", "MyPackage" ]
 gap> provided( "odd", 2144, rec( package := "" ) );
 Error, <desc>.package must be a non-empty string
+
+#
+# an unknown component, say one only a later version of this package knows,
+# is ignored
+#
+gap> level := InfoLevel( InfoWarning );;
+gap> SetInfoLevel( InfoWarning, 1 );
+gap> provided( "newer", 2160, rec( later := 42 ) );
+gap> NumberSmallGroups( 2160 );
+1
+gap> SetInfoLevel( InfoWarning, 2 );
+gap> provided( "newer still", 2184, rec( later := 42 ) );
+#I  SmallGroupsAddLayer: ignoring unknown component <desc>.later
+gap> SetInfoLevel( InfoWarning, level );
 
 #
 # put the library back as it was, so the stand-ins do not follow the rest of
