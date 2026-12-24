@@ -63,7 +63,7 @@ gap> SmallGroupsInformation( 2016 );
 gap> r := SmallGroupsInformationRecord( 2016 );;
 gap> [ r.layer, r.number, r.idAvailable, r.indexed, r.ranges ];
 [ "two of them", 2, true, [  ], [  ] ]
-gap> IsBound( r.layerNumber ) or IsBound( r.description );
+gap> IsBound( r.layerNumber ) or IsBound( r.package );
 false
 
 #
@@ -309,8 +309,8 @@ gap> SmallGroupsAddLayer( rec( name := "no id", available := ReturnFail,
 Error, <desc>.idAvailable is of no use without <desc>.id
 
 #
-# 'informationRecord' describes the groups of an order as data; its
-# 'description' is what 'SmallGroupsInformation' prints
+# 'informationRecord' describes the groups of an order as data, which
+# 'SmallGroupsInformation' prints instead of calling 'information'
 #
 gap> SmallGroupsAddLayer( rec(
 >        name := "described",
@@ -322,27 +322,66 @@ gap> SmallGroupsAddLayer( rec(
 >        end,
 >        group := { order, i, inforec } -> CyclicGroup( order ),
 >        informationRecord := function( order, inforec, num )
->            return rec( description := "\n  Just the cyclic one.\n",
+>            return rec( comment := "Just one group.\nIt is not hard to find.",
 >                        ranges := [ rec( from := 1, to := 1,
 >                                         text := "cyclic",
 >                                         values := rec( IsCyclic := true ) ) ],
->                        sources := [ "Hoelder1893" ] );
+>                        sources := [ rec( Label := "Nobody99" ) ] );
+>        end,
+>        information := function( order, inforec, num )
+>            Print( "not printed\n" );
 >        end ) );
 gap> SmallGroupsInformation( 2088 );
 
   There is 1 group of order 2088.
 
-  Just the cyclic one.
+  Just one group.
+
+  It is not hard to find.
+
+     1: cyclic
 
   This size belongs to the layer "described". 
   IdSmallGroup is not available for this size. 
  
 gap> r := SmallGroupsInformationRecord( 2088 );;
-gap> [ r.ranges[ 1 ].text, r.sources ];
-[ "cyclic", [ "Hoelder1893" ] ]
+gap> [ r.ranges[ 1 ].text, r.sources[ 1 ].Label ];
+[ "cyclic", "Nobody99" ]
 gap> SmallGroupsAddLayer( rec( name := "uninformed", available := ReturnFail,
 >                              group := ReturnFail, informationRecord := 42 ) );
 Error, <desc>.informationRecord must be a function
+
+#
+# 'package' defaults to the package whose files GAP is reading
+#
+gap> SmallGroupsInformationRecord( 30 ).package;
+"SmallGrp"
+gap> provided := function( name, order, more )
+>        local desc;
+>        desc := ShallowCopy( more );
+>        desc.name := name;
+>        desc.available := function( n )
+>            if n <> order then
+>                return fail;
+>            fi;
+>            return rec( number := 1 );
+>        end;
+>        desc.group := { n, i, inforec } -> CyclicGroup( n );
+>        SmallGroupsAddLayer( desc );
+>    end;;
+gap> provided( "stated", 2112, rec( package := "MyPackage" ) );
+gap> SmallGroupsInformationRecord( 2112 ).package;
+"MyPackage"
+gap> IsBound( GAPInfo.PackageCurrent );
+false
+gap> GAPInfo.PackageCurrent := rec( PackageName := "Loading" );;
+gap> provided( "deduced", 2128, rec() );
+gap> provided( "both", 2136, rec( package := "MyPackage" ) );
+gap> Unbind( GAPInfo.PackageCurrent );
+gap> List( [ 2128, 2136 ], n -> SmallGroupsInformationRecord( n ).package );
+[ "Loading", "MyPackage" ]
+gap> provided( "odd", 2144, rec( package := "" ) );
+Error, <desc>.package must be a non-empty string
 
 #
 # put the library back as it was, so the stand-ins do not follow the rest of
@@ -351,8 +390,9 @@ Error, <desc>.informationRecord must be a function
 gap> SMALL_GROUPS_LAYERS := saved.byName;;
 gap> SMALL_GROUPS_LAYER_LIST := saved.layers;;
 gap> SMALL_AVAILABLE_FUNCS := saved.avail;;
-gap> List( [ 2016, 2025, 2040, 2052, 2064, 2072, 2088 ], SmallGroupsAvailable );
-[ false, false, false, false, false, false, false ]
+gap> List( [ 2016, 2025, 2040, 2052, 2064, 2072, 2088, 2112 ],
+>          SmallGroupsAvailable );
+[ false, false, false, false, false, false, false, false ]
 gap> NumberSmallGroups( 96 );
 231
 
