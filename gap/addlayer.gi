@@ -87,6 +87,18 @@ SMALL_GROUPS_LAYERS.SmallGrp := rec(
     information := function( size, inforec, num )
         SMALL_GROUPS_INFORMATION[ inforec.func ]( size, inforec, num );
     end,
+    informationRecord := function( size, inforec, num )
+        local r;
+        # orders added the old way may come without a record
+        if not IsBound( SMALL_GROUPS_INFORMATION_RECORDS[ inforec.func ] ) then
+            return fail;
+        fi;
+        r := SMALL_GROUPS_INFORMATION_RECORDS[ inforec.func ]
+                 ( size, inforec, num );
+        r.package := "SmallGrp";
+        r.sources := SMALL_GROUPS_SOURCES( inforec );
+        return r;
+    end,
 );
 
 SMALL_GROUPS_LAYER_LIST[ 1 ] := SMALL_GROUPS_LAYERS.SmallGrp;
@@ -148,13 +160,13 @@ InstallGlobalFunction( SmallGroupsAddLayer, function( desc )
         Error( "<desc> must be a record" );
     fi;
 
-    known := [ "name", "available", "group", "id", "idAvailable", "number",
-               "properties", "information", "select", "count",
-               "before", "after" ];
-    for comp in RecNames( desc ) do
-        if not comp in known then
-            Error( "unknown component <desc>.", comp );
-        fi;
+    known := [ "name", "package", "available", "group", "id", "idAvailable",
+               "number", "properties", "information", "informationRecord",
+               "select", "count", "before", "after" ];
+    # no error: a later version of this package may know further components
+    for comp in Difference( RecNames( desc ), known ) do
+        Info( InfoWarning, 2,
+              "SmallGroupsAddLayer: ignoring unknown component <desc>.", comp );
     od;
     for comp in [ "name", "available", "group" ] do
         if not IsBound( desc.( comp ) ) then
@@ -164,11 +176,16 @@ InstallGlobalFunction( SmallGroupsAddLayer, function( desc )
     if not IsString( desc.name ) or IsEmpty( desc.name ) then
         Error( "<desc>.name must be a non-empty string" );
     fi;
+    if IsBound( desc.package )
+       and ( not IsString( desc.package ) or IsEmpty( desc.package ) ) then
+        Error( "<desc>.package must be a non-empty string" );
+    fi;
     if IsBound( SMALL_GROUPS_LAYERS.( desc.name ) ) then
         Error( "a layer named \"", desc.name, "\" is already registered" );
     fi;
     for comp in [ "available", "group", "id", "idAvailable", "number",
-                  "properties", "information", "select", "count" ] do
+                  "properties", "information", "informationRecord",
+                  "select", "count" ] do
         if IsBound( desc.( comp ) ) and not IsFunction( desc.( comp ) ) then
             Error( "<desc>.", comp, " must be a function" );
         fi;
@@ -185,6 +202,10 @@ InstallGlobalFunction( SmallGroupsAddLayer, function( desc )
     fi;
 
     layer := ShallowCopy( desc );
+    # the package whose files GAP is reading right now
+    if not IsBound( layer.package ) and IsBound( GAPInfo.PackageCurrent ) then
+        layer.package := GAPInfo.PackageCurrent.PackageName;
+    fi;
     for comp in [ "before", "after" ] do
         if not IsBound( layer.( comp ) ) then
             layer.( comp ) := [ ];

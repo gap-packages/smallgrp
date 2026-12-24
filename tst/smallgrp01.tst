@@ -88,12 +88,12 @@ gap> IdsOfAllSmallGroups( Size, 60, IsSupersolvableGroup, true );
 gap> SmallGroupsInformation( 32 );
 
   There are 51 groups of order 32.
-  They are sorted by their ranks. 
-     1 is cyclic. 
-     2 - 20 have rank 2.
-     21 - 44 have rank 3.
-     45 - 50 have rank 4.
-     51 is elementary abelian. 
+  They are sorted by rank.
+     1: cyclic
+     2 - 20: rank 2
+     21 - 44: rank 3
+     45 - 50: rank 4
+     51: elementary abelian
 
   The following selection criteria are indexed for this size:
      IsAbelian, IsNilpotentGroup, IsSupersolvableGroup, IsSolvableGroup,
@@ -102,6 +102,43 @@ gap> SmallGroupsInformation( 32 );
   This size belongs to layer 2 of the SmallGroups library. 
   IdSmallGroup is available for this size. 
  
+
+# doc/../gap/small.gd:1052-1088
+gap> r := SmallGroupsInformationRecord( 32 );;
+gap> r.number;
+51
+gap> r.layer;  r.layerNumber;  r.package;  r.idAvailable;
+"SmallGrp"
+2
+"SmallGrp"
+true
+gap> r.indexed;
+[ "IsAbelian", "IsNilpotentGroup", "IsSupersolvableGroup", "IsSolvableGroup", 
+  "PClassPGroup", "RankPGroup", "FrattinifactorSize", "FrattinifactorId" ]
+gap> r.sortedBy;
+"rank"
+gap> r.ranges[ 2 ];
+rec( from := 2, text := "rank 2", to := 20, values := rec( RankPGroup := 2 ) )
+gap> for x in SmallGroupsInformationRecord( 1920 ).ranges do
+>      Print( x.from, " - ", x.to, ": ", x.text, "\n" );
+>    od;
+1 - 2328: nilpotent
+2329 - 236344: non-nilpotent with normal Hall (3,5)-subgroup
+236345 - 240416: solvable without normal Hall (3,5)-subgroup
+240417 - 241004: not solvable
+gap> SmallGroupsInformationRecord( 1920 ).ranges[ 3 ].values;
+rec( IsNilpotentGroup := false, IsSolvableGroup := true )
+gap> Print( SmallGroupsInformationRecord( 2010 ).comment, "\n" );
+The groups of squarefree order have a cyclic socle and a cyclic socle factor.
+gap> for x in r.sources do
+>      Print( x.Label, ": ", x.title, " (", x.year, ")\n" );
+>    od;
+OBr90: The {$p$}-group generation algorithm (1990)
+JNO90: The groups of order 128 (1990)
+OBr91: The groups of order {$256$} (1991)
+BescheEick98: Construction of finite groups (1999)
+BescheEick1000: The groups of order at most 1000 except 512 and 768 (1999)
+BescheEick768: The groups of order {$q^n \cdot p$} (2001)
 
 # doc/../gap/small.gd:854-856
 gap> UnloadSmallGroupsData();

@@ -956,12 +956,12 @@ DeclareGlobalFunction( "IdStandardPresented512Group" );
 ##  gap> SmallGroupsInformation( 32 );
 ##  
 ##    There are 51 groups of order 32.
-##    They are sorted by their ranks. 
-##       1 is cyclic. 
-##       2 - 20 have rank 2.
-##       21 - 44 have rank 3.
-##       45 - 50 have rank 4.
-##       51 is elementary abelian. 
+##    They are sorted by rank.
+##       1: cyclic
+##       2 - 20: rank 2
+##       21 - 44: rank 3
+##       45 - 50: rank 4
+##       51: elementary abelian
 ##  
 ##    The following selection criteria are indexed for this size:
 ##       IsAbelian, IsNilpotentGroup, IsSupersolvableGroup, IsSolvableGroup,
@@ -976,6 +976,121 @@ DeclareGlobalFunction( "IdStandardPresented512Group" );
 ##  <#/GAPDoc>
 ##
 DeclareGlobalFunction( "SmallGroupsInformation" );
+
+#############################################################################
+##
+#F  SmallGroupsInformationRecord( <order> )
+##
+##  <#GAPDoc Label="SmallGroupsInformationRecord">
+##  <ManSection>
+##  <Func Name="SmallGroupsInformationRecord" Arg='order'/>
+##
+##  <Description>
+##  returns the information that <Ref Func="SmallGroupsInformation"/> prints
+##  as a record, or <K>fail</K> if the groups of order <A>order</A> are not
+##  available. Its components are:
+##  <List>
+##  <Mark><C>order</C>, <C>number</C></Mark>
+##  <Item>
+##    the order and the number of groups of that order.
+##  </Item>
+##  <Mark><C>layer</C></Mark>
+##  <Item>
+##    the name of the layer that provides the groups, see
+##    <Ref Func="SmallGroupsAddLayer"/>; it is <C>"SmallGrp"</C> for the
+##    layers of this package, which are then numbered by
+##    <C>layerNumber</C> as in Chapter <Ref Chap="Organisation"/>.
+##  </Item>
+##  <Mark><C>package</C></Mark>
+##  <Item>
+##    optional, the name of the package that provides the layer, for example
+##    <C>"SmallGrp"</C>.
+##  </Item>
+##  <Mark><C>idAvailable</C></Mark>
+##  <Item>
+##    whether <Ref Attr="IdSmallGroup"/> is available for this order.
+##  </Item>
+##  <Mark><C>indexed</C></Mark>
+##  <Item>
+##    the names of the selection criteria that the selection functions know
+##    for this order without constructing groups, for example
+##    <C>[ "IsAbelian", "RankPGroup" ]</C>.
+##  </Item>
+##  <Mark><C>ranges</C></Mark>
+##  <Item>
+##    a list describing how the groups are arranged, possibly empty. Each
+##    entry is a record with components <C>from</C> and <C>to</C>, the first
+##    and the last index of a range of groups; <C>text</C>, a description
+##    of what these groups have in common; and <C>values</C>, a record
+##    mapping names of attributes to the value that all these groups have.
+##    For example, the groups 2 to 20 of order 32 have rank 2, so there
+##    <C>text</C> is <C>"rank 2"</C> and <C>values</C> is
+##    <C>rec( RankPGroup := 2 )</C>. Not everything that <C>text</C> says
+##    need be the value of an attribute.
+##  </Item>
+##  <Mark><C>sortedBy</C></Mark>
+##  <Item>
+##    optional, a description of the invariant by which the groups are
+##    sorted, for example <C>"rank"</C> or <C>"Frattini factor"</C>.
+##  </Item>
+##  <Mark><C>comment</C></Mark>
+##  <Item>
+##    optional, a string with what else there is to say about these groups,
+##    for example who classified them. It is neither wrapped nor indented;
+##    newline characters only separate paragraphs.
+##  </Item>
+##  <Mark><C>sources</C></Mark>
+##  <Item>
+##    optional, a list of the publications that determined these groups. Each
+##    entry is a record as returned by
+##    <Ref Func="ParseBibFiles" BookName="GAPDoc"/>, with components such as
+##    <C>author</C>, <C>title</C> and <C>year</C>. Its component <C>Label</C>
+##    is the key of the publication in the bibliography of the package
+##    providing the layer, for example <C>"BescheEick98"</C>.
+##  </Item>
+##  </List>
+##  <Example><![CDATA[
+##  gap> r := SmallGroupsInformationRecord( 32 );;
+##  gap> r.number;
+##  51
+##  gap> r.layer;  r.layerNumber;  r.package;  r.idAvailable;
+##  "SmallGrp"
+##  2
+##  "SmallGrp"
+##  true
+##  gap> r.indexed;
+##  [ "IsAbelian", "IsNilpotentGroup", "IsSupersolvableGroup", "IsSolvableGroup", 
+##    "PClassPGroup", "RankPGroup", "FrattinifactorSize", "FrattinifactorId" ]
+##  gap> r.sortedBy;
+##  "rank"
+##  gap> r.ranges[ 2 ];
+##  rec( from := 2, text := "rank 2", to := 20, values := rec( RankPGroup := 2 ) )
+##  gap> for x in SmallGroupsInformationRecord( 1920 ).ranges do
+##  >      Print( x.from, " - ", x.to, ": ", x.text, "\n" );
+##  >    od;
+##  1 - 2328: nilpotent
+##  2329 - 236344: non-nilpotent with normal Hall (3,5)-subgroup
+##  236345 - 240416: solvable without normal Hall (3,5)-subgroup
+##  240417 - 241004: not solvable
+##  gap> SmallGroupsInformationRecord( 1920 ).ranges[ 3 ].values;
+##  rec( IsNilpotentGroup := false, IsSolvableGroup := true )
+##  gap> Print( SmallGroupsInformationRecord( 2010 ).comment, "\n" );
+##  The groups of squarefree order have a cyclic socle and a cyclic socle factor.
+##  gap> for x in r.sources do
+##  >      Print( x.Label, ": ", x.title, " (", x.year, ")\n" );
+##  >    od;
+##  OBr90: The {$p$}-group generation algorithm (1990)
+##  JNO90: The groups of order 128 (1990)
+##  OBr91: The groups of order {$256$} (1991)
+##  BescheEick98: Construction of finite groups (1999)
+##  BescheEick1000: The groups of order at most 1000 except 512 and 768 (1999)
+##  BescheEick768: The groups of order {$q^n \cdot p$} (2001)
+##  ]]></Example>
+##  </Description>
+##  </ManSection>
+##  <#/GAPDoc>
+##
+DeclareGlobalFunction( "SmallGroupsInformationRecord" );
 
 #############################################################################
 ##
@@ -996,6 +1111,13 @@ DeclareGlobalFunction( "SmallGroupsInformation" );
 ##  <Item>
 ##    a string naming the layer. Must be unique. Can be used by other
 ##    layers to refer to this one.
+##  </Item>
+##  <Mark><C>package</C></Mark>
+##  <Item>
+##    optional, the name of the package providing the layer. Defaults to the
+##    package &GAP; is loading at that moment, so it is only needed where
+##    &GAP; does not know that package, as in the files of a package
+##    extension.
 ##  </Item>
 ##  <Mark><C>available</C></Mark>
 ##  <Item>
@@ -1039,6 +1161,17 @@ DeclareGlobalFunction( "SmallGroupsInformation" );
 ##    <Ref Func="SmallGroupsInformation"/> should say about that order
 ##    beyond the number of groups.
 ##  </Item>
+##  <Mark><C>informationRecord</C></Mark>
+##  <Item>
+##    optional, a function taking three arguments
+##    <A>order</A>, <A>inforec</A>, <A>number</A>, and which returns
+##    <K>fail</K> or a record with some of the components <C>ranges</C>,
+##    <C>sortedBy</C>, <C>comment</C> and <C>sources</C> described in
+##    <Ref Func="SmallGroupsInformationRecord"/>. If it returns a record,
+##    <Ref Func="SmallGroupsInformation"/> prints <C>comment</C>,
+##    <C>sortedBy</C> and <C>ranges</C> from that instead of calling
+##    <C>information</C>.
+##  </Item>
 ##  <Mark><C>properties</C></Mark>
 ##  <Item>
 ##    optional, a function <C>( <A>order</A>, <A>inforec</A> )</C> reporting
@@ -1062,6 +1195,11 @@ DeclareGlobalFunction( "SmallGroupsInformation" );
 ##    <C>"SmallGrp"</C>, which without a wish to the contrary comes first.
 ##  </Item>
 ##  </List>
+##  Unknown components are ignored, so a layer can provide components that
+##  only later versions of this package use. To find misspelled ones, set the
+##  level of <Ref InfoClass="InfoWarning" BookName="ref"/> to 2, which reports
+##  them.
+##  <P/>
 ##  Where two layers cover an order, the one consulted first wins.
 ##  <Log><![CDATA[
 ##  SmallGroupsAddLayer( rec(

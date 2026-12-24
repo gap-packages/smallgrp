@@ -60,6 +60,11 @@ gap> SmallGroupsInformation( 2016 );
   This size belongs to the layer "two of them". 
   IdSmallGroup is available for this size. 
  
+gap> r := SmallGroupsInformationRecord( 2016 );;
+gap> [ r.layer, r.number, r.idAvailable, r.indexed, r.ranges ];
+[ "two of them", 2, true, [  ], [  ] ]
+gap> IsBound( r.layerNumber ) or IsBound( r.package );
+false
 
 #
 # The layer is registered by name, behind the layers of this library.
@@ -70,9 +75,6 @@ gap> SmallGroupsAddLayer( rec( name := "two of them",
 >                              available := ReturnFail,
 >                              group := ReturnFail ) );
 Error, a layer named "two of them" is already registered
-gap> SmallGroupsAddLayer( rec( name := "typo", available := ReturnFail,
->                              group := ReturnFail, ids := ReturnFail ) );
-Error, unknown component <desc>.ids
 gap> SmallGroupsAddLayer( rec( name := "sparse", available := ReturnFail ) );
 Error, <desc>.group must be given
 gap> SmallGroupsAddLayer( 42 );
@@ -232,6 +234,9 @@ gap> NumberSmallGroups( 2079 );
 9
 gap> SMALL_AVAILABLE( 2079 ).layer.name;
 "SmallGrp"
+gap> r := SmallGroupsInformationRecord( 2079 );;
+gap> [ r.layer, r.layerNumber, r.number, r.ranges, IsBound( r.sources ) ];
+[ "SmallGrp", 12, 9, [  ], false ]
 gap> claim( "epsilon", 8, rec() );
 gap> NumberSmallGroups( 2079 );
 9
@@ -301,14 +306,104 @@ gap> SmallGroupsAddLayer( rec( name := "no id", available := ReturnFail,
 Error, <desc>.idAvailable is of no use without <desc>.id
 
 #
+# 'informationRecord' describes the groups of an order as data, which
+# 'SmallGroupsInformation' prints instead of calling 'information'
+#
+gap> SmallGroupsAddLayer( rec(
+>        name := "described",
+>        available := function( order )
+>            if order <> 2088 then
+>                return fail;
+>            fi;
+>            return rec( number := 1 );
+>        end,
+>        group := { order, i, inforec } -> CyclicGroup( order ),
+>        informationRecord := function( order, inforec, num )
+>            return rec( comment := "Just one group.\nIt is not hard to find.",
+>                        ranges := [ rec( from := 1, to := 1,
+>                                         text := "cyclic",
+>                                         values := rec( IsCyclic := true ) ) ],
+>                        sources := [ rec( Label := "Nobody99" ) ] );
+>        end,
+>        information := function( order, inforec, num )
+>            Print( "not printed\n" );
+>        end ) );
+gap> SmallGroupsInformation( 2088 );
+
+  There is 1 group of order 2088.
+
+  Just one group.
+
+  It is not hard to find.
+
+     1: cyclic
+
+  This size belongs to the layer "described". 
+  IdSmallGroup is not available for this size. 
+ 
+gap> r := SmallGroupsInformationRecord( 2088 );;
+gap> [ r.ranges[ 1 ].text, r.sources[ 1 ].Label ];
+[ "cyclic", "Nobody99" ]
+gap> SmallGroupsAddLayer( rec( name := "uninformed", available := ReturnFail,
+>                              group := ReturnFail, informationRecord := 42 ) );
+Error, <desc>.informationRecord must be a function
+
+#
+# 'package' defaults to the package whose files GAP is reading
+#
+gap> SmallGroupsInformationRecord( 30 ).package;
+"SmallGrp"
+gap> provided := function( name, order, more )
+>        local desc;
+>        desc := ShallowCopy( more );
+>        desc.name := name;
+>        desc.available := function( n )
+>            if n <> order then
+>                return fail;
+>            fi;
+>            return rec( number := 1 );
+>        end;
+>        desc.group := { n, i, inforec } -> CyclicGroup( n );
+>        SmallGroupsAddLayer( desc );
+>    end;;
+gap> provided( "stated", 2112, rec( package := "MyPackage" ) );
+gap> SmallGroupsInformationRecord( 2112 ).package;
+"MyPackage"
+gap> IsBound( GAPInfo.PackageCurrent );
+false
+gap> GAPInfo.PackageCurrent := rec( PackageName := "Loading" );;
+gap> provided( "deduced", 2128, rec() );
+gap> provided( "both", 2136, rec( package := "MyPackage" ) );
+gap> Unbind( GAPInfo.PackageCurrent );
+gap> List( [ 2128, 2136 ], n -> SmallGroupsInformationRecord( n ).package );
+[ "Loading", "MyPackage" ]
+gap> provided( "odd", 2144, rec( package := "" ) );
+Error, <desc>.package must be a non-empty string
+
+#
+# an unknown component, say one only a later version of this package knows,
+# is ignored
+#
+gap> level := InfoLevel( InfoWarning );;
+gap> SetInfoLevel( InfoWarning, 1 );
+gap> provided( "newer", 2160, rec( later := 42 ) );
+gap> NumberSmallGroups( 2160 );
+1
+gap> SetInfoLevel( InfoWarning, 2 );
+gap> provided( "newer still", 2184, rec( later := 42 ) );
+#I  SmallGroupsAddLayer: ignoring unknown component <desc>.later
+gap> SetInfoLevel( InfoWarning, level );
+
+#
 # put the library back as it was, so the stand-ins do not follow the rest of
 # the tests around
 #
 gap> SMALL_GROUPS_LAYERS := saved.byName;;
 gap> SMALL_GROUPS_LAYER_LIST := saved.layers;;
 gap> SMALL_AVAILABLE_FUNCS := saved.avail;;
-gap> List( [ 2016, 2025, 2040, 2052, 2064, 2072 ], SmallGroupsAvailable );
-[ false, false, false, false, false, false ]
+gap> List( [ 2016, 2025, 2040, 2052, 2064, 2072, 2088, 2112 ],
+>          SmallGroupsAvailable );
+[ false, false, false, false, false, false, false, false ]
 gap> NumberSmallGroups( 96 );
 231
 
